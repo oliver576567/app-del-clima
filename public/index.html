@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>App del Clima</title>
+</head>
+<body>
+    <div id="offline" class="offline">En este momento no tienens conexion a internet</div>
+ <h1>Aplicacion del clima</h1>
+
+ <div class="container">
+    <div id="ultimabusqueda" class="ultima-busqueda" style="display: none;">
+        <strong>ultima busqueda</strong> <span id="ultimaciudad"></span>
+        <button onclick="Mostrarultimaciudad()">Cargar</button>
+    </div>
+
+    <p>Ingresa la ciudad para obtener el cllima</p>
+
+    <input type="text" name="Ciudad" id="Ciudad" placeholder="Ingresa la Ciudad: "><br>
+    <button onclick="Consultarclima()">Consultar</button>
+    <div id="resultadoclima"></div>
+    <div id="mensajeerror"></div>
+ </div>
+ 
+</body>
+<script src="../js/Function.js"></script>
+</html>
